@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Semarang Zoo - FAQ</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .faq-item {
+      background: white;
+      padding: 20px;
+      margin-bottom: 15px;
+      border-radius: 10px;
+      border-left: 4px solid #2e7d32;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+      transition: all 0.3s ease;
+      cursor: pointer;
+    }
+    
+    .faq-item:hover {
+      transform: translateX(10px);
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    }
+    
+    .faq-item h3 {
+      color: #2e7d32;
+      margin-bottom: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    
+    .faq-item .answer {
+      color: #666;
+      line-height: 1.6;
+      margin-top: 10px;
+    }
+    
+    .faq-toggle {
+      font-size: 1.2em;
+      transition: transform 0.3s ease;
+    }
+    
+    .faq-item.active .faq-toggle {
+      transform: rotate(180deg);
+    }
+    
+    body.dark .faq-item {
+      background: #2a2a2a;
+      color: #f1f1f1;
+    }
+    
+    body.dark .faq-item .answer {
+      color: #ccc;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+  <img src="assets/logo.png" alt="Logo Semarang Zoo" class="logo-img">
+  <span>Semarang Zoo</span>
+</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="berita.html">Berita</a></li>
+        <li><a href="profil.html">Profil</a></li>
+        <li class="dropdown">
+          <a href="satwa.html">Satwa ▼</a>
+          <ul class="dropdown-menu">
+            <li><a href="satwa.html#mamalia">Mamalia</a></li>
+            <li><a href="satwa.html#reptil">Reptil</a></li>
+            <li><a href="satwa.html#burung">Burung</a></li>
+          </ul>
+        </li>
+        <li><a href="kontak.html">Kontak Kami</a></li>
+        <li><a href="tiket.html">Tiket</a></li>
+        <li><a href="faq.html" class="active">FAQ</a></li>
+      </ul>
+      <div class="nav-right">
+        <input type="text" id="search" placeholder="Cari FAQ..." />
+        <button id="mode-toggle">🌙</button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="content">
+    <h1 class="fade-in">FAQ - Pertanyaan yang Sering Diajukan</h1>
+    <p class="fade-in">Temukan jawaban atas pertanyaan umum tentang Semarang Zoo</p>
+
+    <div class="faq-container">
+      <div class="faq-item scroll-reveal">
+        <h3>
+          <span>🕐 Jam buka Semarang Zoo?</span>
+          <span class="faq-toggle">▼</span>
+        </h3>
+        <div class="answer">
+          Semarang Zoo buka setiap hari pukul 08.00–17.00 WIB. Loket tiket tutup pada pukul 16.00 WIB. Kami buka di hari libur nasional dan weekend.
+        </div>
+      </div>
+
+      <div class="faq-item scroll-reveal">
+        <h3>
+          <span>🍔 Apakah boleh membawa makanan sendiri?</span>
+          <span class="faq-toggle">▼</span>
+        </h3>
+        <div class="answer">
+          Ya, pengunjung diperbolehkan membawa makanan dan minuman sendiri. Tersedia area piknik yang nyaman. Namun, kami mohon untuk menjaga kebersihan dan membuang sampah pada tempatnya.
+        </div>
+      </div>
+
+      <div class="faq-item scroll-reveal">
+        <h3>
+          <span>🎓 Apakah ada diskon untuk pelajar?</span>
+          <span class="faq-toggle">▼</span>
+        </h3>
+        <div class="answer">
+          Ya! Pelajar dan mahasiswa mendapatkan diskon dengan menunjukkan kartu pelajar/mahasiswa yang masih aktif. Harga tiket pelajar adalah Rp 15.000 per orang.
+        </div>
+      </div>
+
+      <div class="faq-item scroll-reveal">
+        <h3>
+          <span>🐾 Apakah bisa memberi makan satwa?</span>
+          <span class="faq-toggle">▼</span>
+        </h3>
+        <div class="answer">
+          Untuk keamanan pengunjung dan kesehatan satwa, memberi makan satwa hanya diperbolehkan di area Edu Zoo dengan pengawasan petugas. Makanan khusus tersedia untuk dibeli di lokasi.
+        </div>
+      </div>
+
+      <div class="faq-item scroll-reveal">
+        <h3>
+          <span>🚗 Apakah ada biaya parkir?</span>
+          <span class="faq-toggle">▼</span>
+        </h3>
+        <div class="answer">
+          Tidak, parkir di Semarang Zoo GRATIS untuk semua jenis kendaraan. Area parkir kami luas dan dapat menampung mobil pribadi hingga bus pariwisata.
+        </div>
+      </div>
+
+      <div class="faq-item scroll-reveal">
+        <h3>
+          <span>📸 Apakah boleh foto-foto?</span>
+          <span class="faq-toggle">▼</span>
+        </h3>
+        <div class="answer">
+          Ya, pengunjung diperbolehkan mengambil foto untuk keperluan pribadi. Namun, harap tidak menggunakan flash karena dapat mengganggu satwa. Untuk keperluan komersial, silakan hubungi manajemen.
+        </div>
+      </div>
+
+      <div class="faq-item scroll-reveal">
+        <h3>
+          <span>♿ Apakah ramah untuk disabilitas?</span>
+          <span class="faq-toggle">▼</span>
+        </h3>
+        <div class="answer">
+          Ya! Semarang Zoo dilengkapi dengan jalur kursi roda, toilet khusus disabilitas, dan akses yang ramah untuk lansia. Kami juga menyediakan kursi roda gratis (terbatas, first come first served).
+        </div>
+      </div>
+
+      <div class="faq-item scroll-reveal">
+        <h3>
+          <span>🎉 Apakah bisa untuk acara ultah anak?</span>
+          <span class="faq-toggle">▼</span>
+        </h3>
+        <div class="answer">
+          Tentu! Kami menyediakan paket ulang tahun yang mencakup dekorasi, kue, tour guide khusus, dan akses ke Edu Zoo. Untuk informasi lebih lanjut dan reservasi, silakan hubungi kami melalui halaman Kontak.
+        </div>
+      </div>
+
+      <div class="faq-item scroll-reveal">
+        <h3>
+          <span>🦁 Berapa jumlah satwa di Semarang Zoo?</span>
+          <span class="faq-toggle">▼</span>
+        </h3>
+        <div class="answer">
+          Semarang Zoo memiliki lebih dari 100 spesies satwa dari berbagai belahan dunia, termasuk mamalia, reptil, dan burung. Koleksi kami terus bertambah seiring program konservasi yang kami jalankan.
+        </div>
+      </div>
+
+      <div class="faq-item scroll-reveal">
+        <h3>
+          <span>🏥 Apakah satwa di-treatment dengan baik?</span>
+          <span class="faq-toggle">▼</span>
+        </h3>
+        <div class="answer">
+          Kesejahteraan satwa adalah prioritas utama kami. Setiap satwa dirawat oleh tim veteriner profesional dan mendapat nutrisi seimbang. Kandang dirancang menyerupai habitat asli dan dibersihkan secara rutin.
+        </div>
+      </div>
+    </div>
+
+    <section class="scroll-reveal" style="margin-top: 40px;">
+      <h2>❓ Masih Ada Pertanyaan?</h2>
+      <p>Jika pertanyaan Anda belum terjawab, jangan ragu untuk menghubungi kami!</p>
+      <a href="kontak.html" class="btn">Hubungi Kami</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Semarang Zoo | Semua Hak Dilindungi</p>
+  </footer>
+  
+  <script src="js/script.js"></script>
+  <script>
+    // FAQ Accordion Effect
+    const faqItems = document.querySelectorAll('.faq-item');
+    
+    faqItems.forEach(item => {
+      item.addEventListener('click', () => {
+        item.classList.toggle('active');
+        
+        const answer = item.querySelector('.answer');
+        if (item.classList.contains('active')) {
+          answer.style.maxHeight = answer.scrollHeight + 'px';
+        } else {
+          answer.style.maxHeight = '0';
+        }
+      });
+      
+      // Set initial state
+      const answer = item.querySelector('.answer');
+      answer.style.maxHeight = '0';
+      answer.style.overflow = 'hidden';
+      answer.style.transition = 'max-height 0.3s ease';
+    });
+  </script>
+</body>
+</html>
