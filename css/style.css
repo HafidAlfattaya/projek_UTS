@@ -58,7 +58,6 @@ header {
   object-fit: contain;
 }
 
-
 @keyframes logoFloat {
   0%, 100% { transform: translateY(0); }
   50% { transform: translateY(-5px); }
@@ -67,7 +66,8 @@ header {
 .nav-links {
   list-style: none;
   display: flex;
-  gap: 20px;
+  gap: 15px;
+  flex-wrap: nowrap;
 }
 
 .nav-links li {
@@ -77,11 +77,13 @@ header {
 .nav-links a {
   text-decoration: none;
   color: white;
-  padding: 8px 12px;
+  padding: 8px 10px;
   transition: all 0.3s ease;
   border-radius: 5px;
   position: relative;
   overflow: hidden;
+  font-size: 0.95em;
+  white-space: nowrap;
 }
 
 .nav-links a::before {
@@ -117,6 +119,7 @@ header {
   overflow: hidden;
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
   animation: dropdownSlide 0.3s ease;
+  min-width: 150px;
 }
 
 @keyframes dropdownSlide {
@@ -159,11 +162,11 @@ header {
   border-radius: 5px;
   outline: none;
   transition: all 0.3s ease;
-  width: 200px;
+  width: 180px;
 }
 
 #search:focus {
-  width: 250px;
+  width: 220px;
   box-shadow: 0 0 10px rgba(46, 125, 50, 0.3);
 }
 
@@ -198,11 +201,10 @@ header {
   content: "";
   position: absolute;
   top: 0; left: 0; right: 0; bottom: 0;
-  background: rgba(0, 0, 0, 0.4); /* biar teksnya tetap kebaca */
+  background: rgba(0, 0, 0, 0.4);
   z-index: 1;
 }
 
-/* ilangin animasi emoji */
 .jumbotron::after {
   content: none;
 }
@@ -222,25 +224,9 @@ header {
   margin-bottom: 20px;
 }
 
-
 @keyframes floatEmoji {
   0% { transform: translate(-50%, -50%) rotate(0deg); }
   100% { transform: translate(-50%, -50%) rotate(360deg); }
-}
-
-.jumbotron-content {
-  position: relative;
-  z-index: 2;
-}
-
-.jumbotron h1 {
-  font-size: 2.5em;
-  margin-bottom: 10px;
-}
-
-.jumbotron p {
-  font-size: 1.2em;
-  margin-bottom: 20px;
 }
 
 /* === ANIMASI JUMBOTRON === */
@@ -290,6 +276,8 @@ header {
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
   position: relative;
   overflow: hidden;
+  border: none;
+  cursor: pointer;
 }
 
 .btn::before {
@@ -524,6 +512,44 @@ body.dark form textarea {
 }
 
 /* === RESPONSIVE === */
+@media (max-width: 1200px) {
+  .navbar {
+    width: 95%;
+  }
+  
+  .nav-links {
+    gap: 10px;
+  }
+  
+  .nav-links a {
+    padding: 8px 8px;
+    font-size: 0.9em;
+  }
+  
+  #search {
+    width: 150px;
+  }
+  
+  #search:focus {
+    width: 180px;
+  }
+}
+
+@media (max-width: 992px) {
+  .nav-links {
+    gap: 8px;
+  }
+  
+  .nav-links a {
+    padding: 6px 6px;
+    font-size: 0.85em;
+  }
+  
+  #search {
+    width: 120px;
+  }
+}
+
 @media (max-width: 768px) {
   .nav-links {
     display: none;

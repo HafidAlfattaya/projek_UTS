@@ -5,37 +5,42 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Semarang Zoo - Berita</title>
   <link rel="stylesheet" href="css/style.css" />
+  <script type="text/JavaScript" src="js/atur1.js"></script>
 </head>
 <body>
-  <!-- Navbar -->
-  <header>
-    <nav class="navbar">
-      <div class="logo">
-  <img src="assets/logo.png" alt="Logo Semarang Zoo" class="logo-img">
-  <span>Semarang Zoo</span>
-</div>
-      <ul class="nav-links">
-        <li><a href="index.html">Beranda</a></li>
-        <li><a href="berita.html" class="active">Berita</a></li>
-        <li><a href="profil.html">Profil</a></li>
-        <li class="dropdown">
-          <a href="satwa.html">Satwa ▼</a>
-          <ul class="dropdown-menu">
-            <li><a href="satwa.html#mamalia">Mamalia</a></li>
-            <li><a href="satwa.html#reptil">Reptil</a></li>
-            <li><a href="satwa.html#burung">Burung</a></li>
-          </ul>
-        </li>
-        <li><a href="kontak.html">Kontak Kami</a></li>
-        <li><a href="tiket.html">Tiket</a></li>
-        <li><a href="faq.html">FAQ</a></li>
-      </ul>
-      <div class="nav-right">
-        <input type="text" id="search" placeholder="Cari berita..." />
-        <button id="mode-toggle">🌙</button>
-      </div>
-    </nav>
-  </header>
+  <!-- NAVBAR -->
+<header>
+  <nav class="navbar">
+    <div class="logo">
+      <img src="assets/logo.png" alt="Logo Semarang Zoo" class="logo-img">
+      <span>Semarang Zoo</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Beranda</a></li>
+      <li><a href="berita.html">Berita</a></li>
+      <li><a href="profil.html">Profil</a></li>
+
+      <li class="dropdown">
+        <a href="satwa.html">Satwa ▼</a>
+        <ul class="dropdown-menu">
+          <li><a href="satwa.html#mamalia">Mamalia</a></li>
+          <li><a href="satwa.html#reptil">Reptil</a></li>
+          <li><a href="satwa.html#burung">Burung</a></li>
+        </ul>
+      </li>
+
+      <li><a href="kontak.html">Kontak Kami</a></li>
+      <li><a href="tiket.html">Tiket</a></li>
+      <li><a href="promo.html">Promo</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+    </ul>
+
+    <div class="nav-right">
+      <input type="text" id="search" placeholder="Cari di Semarang Zoo..." />
+      <button id="mode-toggle" title="Ubah Mode">🌙</button>
+    </div>
+  </nav>
+</header>
 
   <main class="content">
     <h1 class="fade-in">Berita Terbaru Semarang Zoo</h1>
@@ -63,7 +68,8 @@
   </main>
 
   <footer>
-    <p>© 2025 Semarang Zoo | Semua Hak Dilindungi</p>
+    <p>© 2025 Semarang Zoo | Semua Hak Dilindungi <span id="clock"></span></p>
+    <p>dibuat oleh Muhammad Hafidl Al Fattaya - A12.2024.07199</p>
   </footer>
   <script src="js/script.js"></script>
 </body>

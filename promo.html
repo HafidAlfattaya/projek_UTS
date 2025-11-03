@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Semarang Zoo - Promo</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script type="text/JavaScript" src="js/atur1.js"></script>
+  <style>
+    .promo-header {
+      background: linear-gradient(135deg, #2e7d32 0%, #1b5e20 100%);
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+      border-radius: 15px;
+      margin-bottom: 40px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    }
+
+    .promo-header h1 {
+      color: white;
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+
+    .promo-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 30px;
+      margin: 40px 0;
+    }
+
+    .promo-card {
+      background: white;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      transition: all 0.4s ease;
+    }
+
+    .promo-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    }
+
+    .promo-card-img {
+      height: 200px;
+      background: linear-gradient(135deg, #4caf50 0%, #2e7d32 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 80px;
+    }
+
+    .promo-card-body {
+      padding: 25px;
+      text-align: center;
+    }
+
+    .promo-card-title {
+      color: #2e7d32;
+      font-size: 1.5em;
+      font-weight: bold;
+      margin-bottom: 15px;
+    }
+
+    .promo-price {
+      background: #f1f8f4;
+      padding: 15px;
+      border-radius: 10px;
+      margin: 20px 0;
+    }
+
+    .promo-price-old {
+      text-decoration: line-through;
+      color: #999;
+      font-size: 0.9em;
+    }
+
+    .promo-price-new {
+      color: #2e7d32;
+      font-size: 2em;
+      font-weight: bold;
+      margin-top: 5px;
+    }
+
+    /* Dark mode */
+    body.dark .promo-card {
+      background-color: #2a2a2a;
+    }
+
+    body.dark .promo-card-title {
+      color: #4caf50;
+    }
+
+    body.dark .promo-price {
+      background-color: #1e1e1e;
+    }
+
+    body.dark .promo-price-new {
+      color: #4caf50;
+    }
+
+    @media (max-width: 768px) {
+      .promo-header h1 {
+        font-size: 1.8em;
+      }
+      .promo-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <img src="assets/logo.png" alt="Logo Semarang Zoo" class="logo-img">
+        <span>Semarang Zoo</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="berita.html">Berita</a></li>
+        <li><a href="profil.html">Profil</a></li>
+        <li class="dropdown">
+          <a href="satwa.html">Satwa ▼</a>
+          <ul class="dropdown-menu">
+            <li><a href="satwa.html#mamalia">Mamalia</a></li>
+            <li><a href="satwa.html#reptil">Reptil</a></li>
+            <li><a href="satwa.html#burung">Burung</a></li>
+          </ul>
+        </li>
+        <li><a href="kontak.html">Kontak Kami</a></li>
+        <li><a href="tiket.html">Tiket</a></li>
+        <li><a href="promo.html" class="active">Promo</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+      </ul>
+      <div class="nav-right">
+        <input type="text" id="search" placeholder="Cari promo..." />
+        <button id="mode-toggle">🌙</button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Content -->
+  <main class="content">
+    <!-- Header -->
+    <div class="promo-header fade-in">
+      <h1>🎊 Promo Spesial 🎊</h1>
+      <p>Penawaran Terbaik untuk Kunjungan Anda</p>
+    </div>
+
+    <!-- Promo Cards -->
+    <div class="promo-grid">
+      
+      <div class="promo-card scroll-reveal">
+        <div class="promo-card-img">🎫</div>
+        <div class="promo-card-body">
+          <h3 class="promo-card-title">Diskon Tiket Online</h3>
+          <div class="promo-price">
+            <div class="promo-price-old">Rp 30.000</div>
+            <div class="promo-price-new">Rp 22.500</div>
+          </div>
+          <p>Hemat 25% beli tiket online</p>
+          <a href="tiket.html" class="btn">Beli Sekarang</a>
+        </div>
+      </div>
+
+      <div class="promo-card scroll-reveal">
+        <div class="promo-card-img">👨‍👩‍👧‍👦</div>
+        <div class="promo-card-body">
+          <h3 class="promo-card-title">Paket Keluarga</h3>
+          <div class="promo-price">
+            <div class="promo-price-old">Rp 120.000</div>
+            <div class="promo-price-new">Rp 100.000</div>
+          </div>
+          <p>2 Dewasa + 2 Anak</p>
+          <a href="tiket.html" class="btn">Lihat Detail</a>
+        </div>
+      </div>
+
+      <div class="promo-card scroll-reveal">
+        <div class="promo-card-img">🎒</div>
+        <div class="promo-card-body">
+          <h3 class="promo-card-title">Diskon Pelajar</h3>
+          <div class="promo-price">
+            <div class="promo-price-old">Rp 30.000</div>
+            <div class="promo-price-new">Rp 15.000</div>
+          </div>
+          <p>Dengan kartu pelajar/mahasiswa</p>
+          <a href="tiket.html" class="btn">Info Lengkap</a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- CTA -->
+    <section class="scroll-reveal" style="text-align: center; padding: 30px; background: #f1f8f4; border-radius: 15px;">
+      <h2>Ada Pertanyaan?</h2>
+      <p style="margin: 15px 0;">Hubungi kami untuk info lebih lanjut</p>
+      <a href="kontak.html" class="btn">Hubungi Kami</a>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Semarang Zoo | Semua Hak Dilindungi <span id="clock"></span></p>
+    <p>dibuat oleh Muhammad Hafidl Al Fattaya - A12.2024.07199</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

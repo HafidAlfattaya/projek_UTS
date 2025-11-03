@@ -50,6 +50,8 @@ if (searchInput) {
           'kontak kami': 'kontak.html',
           'hubungi': 'kontak.html',
           'tiket': 'tiket.html',
+          'promo': 'promo.html',
+          'diskon': 'promo.html',
           'faq': 'faq.html'
         };
 
